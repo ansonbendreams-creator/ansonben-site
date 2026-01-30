@@ -1,0 +1,6 @@
+name = "ansonben-site"
+type = "static"
+account_id = "2c9b5d37c806151ef499240460af67f4"
+workers_dev = false
+route = ""
+zone_id = ""
